@@ -1,0 +1,10 @@
+# Ignore Docker data volumes
+prometheus_data/
+grafana_data/
+
+# Ignore any local environment files containing passwords
+.env
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
